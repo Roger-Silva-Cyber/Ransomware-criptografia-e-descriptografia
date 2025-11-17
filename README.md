@@ -1,0 +1,1 @@
+# Ransomware-criptografia-e-descriptografia
